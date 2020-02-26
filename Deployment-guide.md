@@ -354,16 +354,17 @@ If you wish to set up a Power BI report that fetches product feedback data in va
 
 **Step 12:**  This should bring the “Navigation” and “Renamed Columns” step back and the error should go away and you should see the data in the tables.
 
-![powerbidashboardimplementation-part10.png](/Wiki/Images/powerbidashboardimplementation-part10.png)
 [[/Images/powerbidashboardimplementation-part2.png|PowerBI Dashboard]]
 
 **Step 13:**  Once you eliminate errors from both the queries, click “Close and Apply” under the Home menu up at the top. You should see the query change being applied and the report should point to the SharePoint list you created.
 
-![powerbidashboardimplementation-part11.png](/Wiki/Images/powerbidashboardimplementation-part11.png)
+[[/Images/powerbidashboardimplementation-part11.png|PowerBI Dashboard]]
+
 
 **Step 14:**  If still app title shows error icon at top then again go to "Edit Queries" at top menu bar and select the AppConfigurations table then rename the Title column as "Label Name" and click on "Close and Apply" from top menu bar. See below image:
 
-![powerbidashboardimplementation-part14.png](/Wiki/Images/powerbidashboardimplementation-part14.png)
+[[/Images/powerbidashboardimplementation-part14.png|PowerBI Dashboard]]
+
 
 In a similar way if detail table shows error icon then again go to "Edit Queries" at top menu bar and select the "Product Feedback" data table and rename Title column as "Store".
 
@@ -371,11 +372,13 @@ In a similar way if detail table shows error icon then again go to "Edit Queries
 
 **Step 1:** Click on Publish to publish your Power BI Dashboard:
 	
-![powerbidashboardimplementation-part12.png](/Wiki/Images/powerbidashboardimplementation-part12.png)
+[[/Images/powerbidashboardimplementation-part12.png|PowerBI Dashboard]]
+
 
 **Step 2:** After click on publish select the appropriate channel in which you want to publish the report. (We recommand to publish it in "My Workspace")
 
-![powerbidashboardimplementation-part13.png](/Wiki/Images/powerbidashboardimplementation-part13.png)
+[[/Images/powerbidashboardimplementation-part13.png|PowerBI Dashboard]]
+
 
 **Conclusion:** The Associate Insights Power BI Dashboard is customized successfully. This can be further integrated in Microsoft Teams channel.
 
@@ -385,7 +388,8 @@ In a similar way if detail table shows error icon then again go to "Edit Queries
 
 **Step 2:** Click on My workspace -> click on the report name that you have published in the previous step -> click on share icon:
 
-![sharepowerbireport-part.png](/Wiki/Images/sharepowerbireport-part.png)
+[[/Images/sharepowerbireport-part.png|Share PowerBI Dashboard]]
+
 
 **Step 3:** After clicking on share icon you will see a side window (i.e. Share report) where you can add users by searching their name or email id and click on the share.
 
@@ -393,19 +397,19 @@ In a similar way if detail table shows error icon then again go to "Edit Queries
 
 **Step 1:** Go to the Teams channel in which you want to add the Power BI Dashboard and click on "+" icon from top:
 	
-![addpowerbidashboard-part1.png ](/Wiki/Images/addpowerbidashboard-part1.png)
+[[/Images/addpowerbidashboard-part1.png|Add PowerBI Dashboard to Teams]]
 
 **Step 2:** After click on "+" icon it should open a pop-up, in that pop-up search for Power BI and click on it:
 	
-![addpowerbidashboard-part2.png ](/Wiki/Images/addpowerbidashboard-part2.png)
+[[/Images/addpowerbidashboard-part2.png|Add PowerBI Dashboard to Teams]]
 
 **Step 3:** After you click on the Power BI icon it should open the below pop-up, in that pop-up search for the published Power BI Dashboard name and click on it and save it:
 	
-![addpowerbidashboard-part3.png ](/Wiki/Images/addpowerbidashboard-part3.png)
+[[/Images/addpowerbidashboard-part3.png|Add PowerBI Dashboard to Teams]]
 
 **Step 4:** After saving the tab it will open the Power BI Dashboard in the Teams's channel like below:
 	
-![addpowerbidashboard-part4.png ](/Wiki/Images/addpowerbidashboard-part4.png)
+[[/Images/addpowerbidashboard-part4.png|Add PowerBI Dashboard to Teams]]
 
 **8. Set auto refresh frequency of Power BI report:** You need to set refresh frequency of Power BI report to see the updated data published Power BI report in the Teams channel. Please follow the below steps:
 
@@ -413,10 +417,11 @@ In a similar way if detail table shows error icon then again go to "Edit Queries
 
 **Step 2:** Now expand My workspace and select published report under Datasets heading and expand Data source credentials and click on "Edit credentials":
 
-![powerbirefresh-part1.png](/Wiki/Images/powerbirefresh-part1.png)
+
+[[/Images/powerbirefresh-part1.png|Refresh PowerBI report]]
 
 **Step 3:** After you click on Edit credentials that ideally it should open a sign in window. After signed in successfully expand the Scheduled refresh and press the Off/On toggle button so it will become On then click on "Add another time" to set the refresh frequency as per your choice(Select the Refresh frequency and Time zone as appropriate).
 
-![powerbirefresh-part2.png](/Wiki/Images/powerbirefresh-part2.png)
+[[/Images/powerbirefresh-part2.png|Refresh PowerBI report]]
 
 **Note:** You can set upto 9 different time for Scheduled refresh considering 30 minutes difference for each.
