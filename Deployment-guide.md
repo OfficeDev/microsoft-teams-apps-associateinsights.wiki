@@ -162,7 +162,7 @@ You can ignore this step if you already have a Microsoft Team where all required
 
 [[/Images/editsharepointtitlefield-part5.png|Edit SharePoint title]]
 
-	We recommend to repeat this step after creating each list before adding columns. This is must for the application to work correctly as described.
+We recommend to repeat this step after creating each list before adding columns. This is must for the application to work correctly as described.
 
 **2. Importing Power Apps Package**
 
@@ -174,20 +174,21 @@ You can ignore this step if you already have a Microsoft Team where all required
 	
 * Select Apps -> Import canvas app as shown below:
 	
-	![importpowerapps-part1.png](/Wiki/Images/importpowerapps-part1.png)
+	
 [[/Images/importpowerapps-part1.png|Import Power App]]
 	
 * Upload the zip package that you downloaded from "Step 1" via clicking on Upload button.
 
 * Click on the wrench icon present under ‘Action’ label to changes the name of the app. Change the name of the app and click on save:
 	
-	![importpowerapps-part4.png](/Wiki/Images/importpowerapps-part4.png)
+	
+[[/Images/importpowerapps-part4.png|Import Power App]]
 	
 * Click on import button at bottom.
 	
 * You will see a successful image as below:
 	
-	![importpowerapps-part6.png](/Wiki/Images/importpowerapps-part6.png)
+[[/Images/importpowerapps-part6.png|Import Power App]]
 
 	_**Note:**_ _The package is imported successfully._
 
@@ -197,27 +198,27 @@ You can ignore this step if you already have a Microsoft Team where all required
 
 **Step 2:** After the app opens in edit mode, go to data source tab as below:
 
-![configuringapplication-part2.png](/Wiki/Images/configuringapplication-part2.png)
+[[/Images/configuringapplication-part2.png|Configuring Application]]
 
 **Step 3:** Remove the existing SharePoint lists:
 
-![configuringapplication-part3.png](/Wiki/Images/configuringapplication-part3.png)
+[[/Images/configuringapplication-part3.png|Configuring Application]]
 
 **Step 4:** Search for SharePoint in the Data sources search box and click on the SharePoint to create connection.
 
-![configuringapplication-part4.png](/Wiki/Images/configuringapplication-part4.png)
+[[/Images/configuringapplication-part4.png|Configuring Application]]
 
 **Step 5:** Enter the URL of created SharePoint site and click on connect.
 
-![configuringapplication-part5.png](/Wiki/Images/configuringapplication-part5.png)
+[[/Images/configuringapplication-part5.png|Configuring Application]]
 
 **Step 6:** Choose the SharePoint lists you will need in the app and click on Connect:
 
-![configuringapplication-part6.png](/Wiki/Images/configuringapplication-part6.png)
+[[/Images/configuringapplication-part6.png|Configuring Application]]
 
 **Step 7:** Save the app by going to File -> Save option:
 
-![configuringapplication-part7.png](/Wiki/Images/configuringapplication-part7.png)
+[[/Images/configuringapplication-part7.png|Configuring Application]]
 
 **Step 8:** Publish the app and close the app.
 
@@ -237,53 +238,58 @@ You can ignore this step if you already have a Microsoft Team where all required
 
 	* Now share the app by searching the name or typing email address then select the user. Check "Send an email invitation to new users" if you want to send email to the user.
 	
-		![sharepowerapp-part3.png](/Wiki/Images/sharepowerapp-part3.png)
+[[/Images/sharepowerapp-part3.png|Share Power App]]
 
 		Here you will have two options i.e. you can make a user as end user of the App or make a user as Co-owner of the App(Optional).
 		
 		**Make End User:**
 		
-		![sharepowerapp-part4.png](/Wiki/Images/sharepowerapp-part4.png)
+		
+[[/Images/sharepowerapp-part4.png|Share Power App]]
 		
 		**Make Co-owner:**
 		
-		![sharepowerapp-part5.png](/Wiki/Images/sharepowerapp-part5.png)
+		
+[[/Images/sharepowerapp-part5.png|Share Power App]]
 
 *	**Share SharePoint site:** Admin also needs to share the SharePoint site to all individuals who will be using the app. For giving access of SharePoint site, please follow below steps:
 
 	* Go to SharePoint site that is created above in the first point first heading first step (i.e. "Step 1: Create SharePoint site") and click on Settings icon at top right corner and click on the "Site permission":
 		
-		![sharesharepointsite-part1.png](/Wiki/Images/sharesharepointsite-part1.png)
+		
+[[/Images/sharesharepointsite-part1.png|Share SharePoint Site]]
+
 
 	* Click on "Advanced Permissions settings".
 
 	* Click on the Grant Members option from top menu bar and search the user name or type the email address of the user to whom you want to share the site.
 	
-		![sharesharepointsite-part2.png](/Wiki/Images/sharesharepointsite-part2.png)
+		
+[[/Images/sharesharepointsite-part2.png|Share SharePoint Site]]
 
 	**Note:** Once Admin share the app and SharePoint site and User/Co-owner access it for the first time it will ask for Allow/Deny SharePoint data source permission. User/Co-owner should click on "Allow" to use the app.
 	
-	![sharesharepointsite-part3.png](/Wiki/Images/sharesharepointsite-part3.png)
+[[/Images/sharesharepointsite-part3.png|Share SharePoint Site]]
 
 **3. Export Teams Package:** Export Teams package to install the app in the Teams's channel. Please follow below step:
 				
 Open  Power Apps website [Click here](https://make.preview.powerapps.com).  Go to Apps menu in the left menu bar and you will be able to see the app you have imported. Select the imported app, click on Add to Teams and then click on "Download App" to download the app to your local computer (or [Click here](/Package/Associate_Insights_App-Teams_Package.zip) and then click on Download to download zip folder directly):
 
-![exportteamspackage.png](/Wiki/Images/exportteamspackage.png)
+[[/Images/exportteamspackage.png|Export Teams package]]
 
 **4. Add App to Teams's Channel:** Add the exported package in the Teams to consume by the users. Please follow the below steps:
 
 **Step 1:** Go to Teams -> Apps (in the left menu) -> Upload a Custom App. Select the downloaded zip package from the previous step and click on "Open".
 	
-![addtoteams-part1.png](/Wiki/Images/addtoteams-part1.png)
+[[/Images/addtoteams-part1.png|Add to Teams]]
 	
 **Step 2:** After you click on Open you can install the app Teams's Channel. After you click on "Add to Teams" one pop-up will open in that you can select the appropriate channel and then click on add:
 
-![addtoteams-part2.png](/Wiki/Images/addtoteams-part2.png)
+[[/Images/addtoteams-part2.png|Add to Teams]]
 
 Add app to appropriate channel by searching the channel name:
 
-![addtoteams-part3.png](/Wiki/Images/addtoteams-part3.png)
+[[/Images/addtoteams-part3.png|Add to Teams]]
 
 App added to Teams's channel successfully.
 
@@ -317,19 +323,20 @@ If you wish to set up a Power BI report that fetches product feedback data in va
 
 **Step 3:** That should open up the “Edit Queries” screen like below and click on the “Data Source Settings” from the at top:
 
-![powerbidashboardimplementation-part2.png](/Wiki/Images/powerbidashboardimplementation-part2.png)
+
+[[/Images/powerbidashboardimplementation-part2.png|PowerBI Dashboard]]
 
 **Step 4:** Click on “Change Source” from the modal dialog box:
 
-![powerbidashboardimplementation-part3.png](/Wiki/Images/powerbidashboardimplementation-part3.png)
+[[/Images/powerbidashboardimplementation-part3.png|PowerBI Dashboard]]
 
 **Step 5:**  Click on “Change Source” from the modal dialog box then update the SharePoint URL and click on OK and then Close buttons:
 
-![powerbidashboardimplementation-part4.png](/Wiki/Images/powerbidashboardimplementation-part4.png)
+[[/Images/powerbidashboardimplementation-part4.png|PowerBI Dashboard]]
 
 **Step 6:**  After you update the SharePoint URL you will see an error for “Edit Credentials”, click on the “Edit Credentials” and choose “Microsoft Account” from the Authentication pop up, select the site from the drop-down “Select which level to apply these settings to” and click “Sign In”:
 
-![powerbidashboardimplementation-part5.png](/Wiki/Images/powerbidashboardimplementation-part5.png)
+[[/Images/powerbidashboardimplementation-part5.png|PowerBI Dashboard]]
 
 **Step 7:**  After clicking on "Sign In" it should ideally open up a modal window asking you to select your User ID or enter User ID.
 
@@ -337,17 +344,18 @@ If you wish to set up a Power BI report that fetches product feedback data in va
 
 **Step 9:**  After clicking connect, you will ideally see an error. This is normal. Select the Queries on the left hand side where there is an error. Under the “Query Settings” pane on the right hand side, delete the steps “Navigation” and “Renamed Columns” (ideally except the source).
 
-![powerbidashboardimplementation-part8.png](/Wiki/Images/powerbidashboardimplementation-part8.png)
+[[/Images/powerbidashboardimplementation-part8.png|PowerBI Dashboard]]
 
 **Step 10:**  Now the source should populate with all the lists from the SharePoint site.
 
-![powerbidashboardimplementation-part9.png](/Wiki/Images/powerbidashboardimplementation-part9.png)
+[[/Images/powerbidashboardimplementation-part9.png|PowerBI Dashboard]]
 
 **Step 11:**  Select the correct list. If you are fixing the error from “ProductFeedback” query on the left hand Queries window, select “ProductFeedback” list. If you fixing the error on “AppConfigurations” query, select the “AppConfigurations” list. Click on the “Table” against the correct list for the each of the queries.
 
 **Step 12:**  This should bring the “Navigation” and “Renamed Columns” step back and the error should go away and you should see the data in the tables.
 
 ![powerbidashboardimplementation-part10.png](/Wiki/Images/powerbidashboardimplementation-part10.png)
+[[/Images/powerbidashboardimplementation-part2.png|PowerBI Dashboard]]
 
 **Step 13:**  Once you eliminate errors from both the queries, click “Close and Apply” under the Home menu up at the top. You should see the query change being applied and the report should point to the SharePoint list you created.
 
