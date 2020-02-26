@@ -1,5 +1,3 @@
-# Home
-
 **Associate Insights App Template**
 
 Associate Insights is a Power App template designed to capture customer feedback and sentiment through First Line Workers in retail stores through the one on one direct connection with the customers. The feedback submitted through the app can then be used by business teams to derive deep product and operational insights that can be used to improve the product and customer experience.
@@ -15,11 +13,11 @@ Currently Associate Insights app has a single page experience with fields and fi
   
 **Default screen**
 
-![associateinsightsapp_homescreen-part1.png](/Wiki/Images/associateinsightsapp_homescreen-part1.png)
+[[/Images/associateinsightsapp_homescreen-part1.png|Home screen]]
 
 **After Selection**
 
-![associateinsightsapp_homescreen-part2.png](/Wiki/Images/associateinsightsapp_homescreen-part2.png)
+[[/Images/associateinsightsapp_homescreen-part2.png|Home screen with enabled button]]
 
 
 - [Solution overview](Solution-overview)
