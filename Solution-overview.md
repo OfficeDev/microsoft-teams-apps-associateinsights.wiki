@@ -10,4 +10,4 @@ Power Apps has connectors to various Microsoft-based and third-party application
 
 **Data Storage**
 
-* This application uses SharePoint list to store product feedback data and other configurable settings like display names for fields, drop-down data values etc.
+This application uses SharePoint list to store product feedback data and other configurable settings like display names for fields, drop-down data values etc.
