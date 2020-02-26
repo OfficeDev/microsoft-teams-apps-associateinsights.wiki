@@ -27,7 +27,7 @@ You can ignore this step if you already have a Microsoft Team where all required
 * Click on the **Teams** tab in the left menu bar.
 * Click on **Join or create team** and then Click on **Create team** button.
 
-	![joinorcreateteam.png](/Wiki/Images/joinorcreateteam.png)
+[[/Images/joinorcreateteam.png|Join or create Team]]
 
 *	In the resulting popup, select **Build your team from scratch**..
 *	In the popup to select type of the team, select **Private**..
@@ -36,7 +36,7 @@ You can ignore this step if you already have a Microsoft Team where all required
 *	The team will get created successfully which will also create a SharePoint site of the same name.
 *	Enter the SharePoint URL [https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx](https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx)(replace the tenantname with your tenant name) in a browser and login using your SharePoint credentials. Check here and you will be able to see the SharePoint site of the same name under Site section.
 	
-	![sharepointsitenavigation.png](/Wiki/Images/sharepointsitenavigation.png)
+[[/Images/sharepointsitenavigation.png|SharePoint site navigation]]
 
 **Step 2:** Create SharePoint lists.
 *	After completing Step 1 open the team SharePoint site or if you have existing one navigate to your SharePoint site(for existing site navigate to SharePoint portal [https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx](https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx)(replace the tenantname with your tenant name) and search for the Team name that you want to use. 
@@ -44,7 +44,7 @@ You can ignore this step if you already have a Microsoft Team where all required
 
 	Click on New -> List:
 
-	![createsharepointsitelist.png](/Wiki/Images/createsharepointsitelist.png)
+[[/Images/createsharepointsitelist.png|Create SharePoint list]]
 
 	**Important Note:** Please make sure to follow the same list names as mentioned below. You will notice that a default column named “Title” is added to the column list and is set as mandatory by default. Make sure to modify the Title field as “non mandatory” from List Settings option available under Settings button at the top right corner and rename it accordingly. **This needs to be done for each list that you create.** To make the title column non mandatory and rename it, please follow the "Step 3" (i.e. "Step 3: Change Title name in SharePoint lists") after creating each list and before adding any column in it.
 
@@ -92,7 +92,8 @@ You can ignore this step if you already have a Microsoft Team where all required
 
 		**Note:** The serial number given above in the table is only for pointing label name in the image below:
 
-		![powerapplistvaluespointingout.png](/Wiki/Images/powerapplistvaluespointingout.png)
+		
+[[/Images/powerapplistvaluespointingout.png|Power App list values]]
 
 		**Note:** Repeat "Step 2" (i.e. Step 2: Create SharePoint lists) each time for creating below five remaining SharePoint lists.
 
@@ -150,15 +151,16 @@ You can ignore this step if you already have a Microsoft Team where all required
 
 * Click on the Settings icon at the top right of the SharePoint list and click on the List Setting:
 	
-	![editsharepointtitlefield-part1.png](/Wiki/Images/editsharepointtitlefield-part1.png)
+	
+[[/Images/editsharepointtitlefield-part1.png|Edit SharePoint fields]]
 
 *	 Under the “Columns” section, click on the “Title” column under Column (click to edit).
 	
-		![editsharepointtitlefield-part3.png](/Wiki/Images/editsharepointtitlefield-part3.png)
+[[/Images/editsharepointtitlefield-part3.png|Edit SharePoint title]]
 
 * Now change Title name in each list as suggested in SharePoint list creation step (Step 2), Make sure to select “No” under “Require that this column contains information”  and click “Ok” at the bottom.
 
-	![editsharepointtitlefield-part5.png](/Wiki/Images/editsharepointtitlefield-part5.png)
+[[/Images/editsharepointtitlefield-part5.png|Edit SharePoint title]]
 
 	We recommend to repeat this step after creating each list before adding columns. This is must for the application to work correctly as described.
 
@@ -173,6 +175,7 @@ You can ignore this step if you already have a Microsoft Team where all required
 * Select Apps -> Import canvas app as shown below:
 	
 	![importpowerapps-part1.png](/Wiki/Images/importpowerapps-part1.png)
+[[/Images/importpowerapps-part1.png|Import Power App]]
 	
 * Upload the zip package that you downloaded from "Step 1" via clicking on Upload button.
 
