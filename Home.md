@@ -9,15 +9,13 @@ The potential app use cases are:
 
 Currently Associate Insights app has a single page experience with fields and field headers which can be completely customized as per business need.
 
-**Share Product Feedback:**  
-  
-**Default screen**
+Sales personnel interacting with Associate Insights app to record feedback:
 
-[[/Images/associateinsightsapp_homescreen-part1.png|Home screen]]
+[[/Images/Associate Insights_RetailTeam.png|Home screen]]
 
-**After Selection**
+Business Strategy Team analyzing insights generated from the app:
 
-[[/Images/associateinsightsapp_homescreen-part2.png|Home screen with enabled button]]
+[[/Images/Associate Insights_v4_StrategyTeam.png|Home screen with enabled button]]
 
 
 - [Solution overview](Solution-overview)
