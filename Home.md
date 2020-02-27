@@ -11,11 +11,11 @@ Currently Associate Insights app has a single page experience with fields and fi
 
 Sales personnel interacting with Associate Insights app to record feedback:
 
-[[/Images/Associate Insights_RetailTeam.png|Home screen]]
+[[/Images/AssociateInsights_RetailTeam.png|Home screen]]
 
 Business Strategy Team analyzing insights generated from the app:
 
-[[/Images/Associate Insights_v4_StrategyTeam.png|Home screen with enabled button]]
+[[/Images/AssociateInsights_v4_StrategyTeam.png|Home screen with enabled button]]
 
 
 - [Solution overview](Solution-overview)
