@@ -5,7 +5,7 @@ To begin, you will need:
 * Power Apps Studio
 * SharePoint
 * Power BI
-* A copy of Associate Insights app package from GitHub repo [https://github.com/OfficeDev/microsoft-teams-<<ToDo>>](https://github.com/OfficeDev/microsoft-teams-<<ToDo>>)
+* A copy of Associate Insights app package from GitHub repo [here](https://github.com/OfficeDev/microsoft-teams-apps-associateinsights)
 
 **Deployment of Associate Insights Power Apps:**
 
@@ -42,116 +42,114 @@ You can ignore this step if you already have a Microsoft Team where all required
 *	After completing Step 1 open the team SharePoint site or if you have existing one navigate to your SharePoint site(for existing site navigate to SharePoint portal [https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx](https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx)(replace the tenantname with your tenant name) and search for the Team name that you want to use. 
 *	Alternatively you can see your Team name under the Site section, click on it to open your SharePoint site).
 
-	Click on New -> List:
+	Click on New > List:
 
 [[/Images/createsharepointsitelist.png|Create SharePoint list]]
 
-	**Important Note:** Please make sure to follow the same list names as mentioned below. You will notice that a default column named “Title” is added to the column list and is set as mandatory by default. Make sure to modify the Title field as “non mandatory” from List Settings option available under Settings button at the top right corner and rename it accordingly. **This needs to be done for each list that you create.** To make the title column non mandatory and rename it, please follow the "Step 3" (i.e. "Step 3: Change Title name in SharePoint lists") after creating each list and before adding any column in it.
+**Important Note:** Please make sure to follow the same list names as mentioned below. You will notice that a default column named “Title” is added to the column list and is set as mandatory by default. Make sure to modify the Title field as “non mandatory” from List Settings option available under Settings button at the top right corner and rename it accordingly. **This needs to be done for each list that you create.** To make the title column non mandatory and rename it, please follow the "Step 3" (i.e. "Step 3: Change Title name in SharePoint lists") after creating each list and before adding any column in it.
 
-	**How to get the Image URL**
-	* Upload the images to the Shared Documents (Documents folder) folder in the SharePoint site.
-	* Copy the image URL of the image that you just uploaded in Documents which will be like below (for getting URL first click on the name of uploaded image and then click on the View Original button at the top bar): 
+**How to get the Image URL**
+* Upload the images to the Shared Documents (Documents folder) folder in the SharePoint site.
+* Copy the image URL of the image that you just uploaded in Documents which will be like below (for getting URL first click on the name of uploaded image and then click on the View Original button at the top bar): 
 	"sharepointsitename"/Shared%20Documents/"uploaded image name with extension".
 
-	* Now paste this URL in above ImageURL colomn for the respective image(i.e. App_Logo or App_BGImage).
+* Now paste this URL in above ImageURL colomn for the respective image(i.e. App_Logo or App_BGImage).
 
-	**Example:** If the uploaded image name is ‘XYZ.png’ then the image path will be: 
+**Example:** If the uploaded image name is ‘XYZ.png’ then the image path will be: 
 		
-	"sharepointsitename"/Shared%20Documents/XYZ.png
+"sharepointsitename"/Shared%20Documents/XYZ.png
 		
-	**A. Application configuration list**
+**A. Application configuration list**
 
-	*	List name: AppConfigurations
-	*	Description: SharePoint list to store configurable values used in app screens like titles, labels, logos, etc. 
-	*	List structure:
+*	List name: AppConfigurations
+*	Description: SharePoint list to store configurable values used in app screens like titles, labels, logos, etc. 
+*	List structure:
  
-	    |	 Name of column|Type|Comment|
-	    |---|---|---|
-	    |  	LabelName|Single line of Text|Unique value for each label|
-	    |  	LabelValue|Single line of Text|Values to configure the display UI for the application|
-	    |  	ImageURL|Picture|URL of the uploaded images for logo and background|
+    |	 Name of column|Type|Comment|
+    |---|---|---|
+    |  	LabelName|Single line of Text|Unique value for each label|
+    |  	LabelValue|Single line of Text|Values to configure the display UI for the application|
+    |  	ImageURL|Picture|URL of the uploaded images for logo and background|
 
-	*  List Values: Label Name should be populated with below values. Label Values can be as per user requirement and Power Apps will display UI based on these values.
-		|	   Sr. No.|Label Name|Label Value|ImageURL|
-    	|---|---|---|---|
-		|	   1.|AppTitle|Title of the App|NA|
-		|	   2.|AppTitle_BGColor|Background color of the header in hex code|NA|
-		|	   3.|App_Logo|NA|URL of the logo of the app|
-		|	   4.|App_BGImage|NA|URL of the background image of the app|
-		|	   5.|Store_Title|Title text for the Store label|NA|
-		|	   6.|Sentiment_Title|Title text for the Sentiment label|NA|
-		|	   7.|CustomerType_Title|Title text for the Customer Type label|NA|
-		|	   8.|Product_Title|Title text for the Product label|NA|
-		|	   9.|TopicList_Title|Title text for the Topic label|NA|
-		|	   10.|Comment_Title|Title text for the Tell us more comment box label|NA|
+*  List values: Label Name should be populated with below values. Label Values can be as per user requirement and Power Apps will display UI based on these values.
 
-		**_Best Practice_**:
-		* Please select a light color for ‘AppTitle_BGColor’.
-		* Do not add any image for App_BGImage.
-		* Please put asterisk mark before title text of Store label, Sentiment label, Customer Type label, Product label, Topic label and Tell us more comment box label to indicate the mandatory field.
+|	   Sr. No.|Label Name|Label Value|ImageURL|
+|---|---|---|---|
+|	   1.|AppTitle|Title of the App|NA|
+|	   2.|AppTitle_BGColor|Background color of the header in hex code|NA|
+|	   3.|App_Logo|NA|URL of the logo of the app|
+|	   4.|App_BGImage|NA|URL of the background image of the app|
+|	   5.|Store_Title|Title text for the Store label|NA|
+|	   6.|Sentiment_Title|Title text for the Sentiment label|NA|
+|	   7.|CustomerType_Title|Title text for the Customer Type label|NA|
+|	   8.|Product_Title|Title text for the Product label|NA|
+|	   9.|TopicList_Title|Title text for the Topic label|NA|
+|	   10.|Comment_Title|Title text for the Tell us more comment box label|NA|
 
-		**Note:** The serial number given above in the table is only for pointing label name in the image below:
+**_Best Practice_**:
+* Please select a light color for ‘AppTitle_BGColor’.
+* Do not add any image for App_BGImage.
+* Please put asterisk mark before title text of Store label, Sentiment label, Customer Type label, Product label, Topic label and Tell us more comment box label to indicate the mandatory field.
 
+**Note:** The serial number given above in the table is only for pointing label name in the image below:
 		
 [[/Images/powerapplistvaluespointingout.png|Power App list values]]
 
-		**Note:** Repeat "Step 2" (i.e. Step 2: Create SharePoint lists) each time for creating below five remaining SharePoint lists.
+**Note:** Repeat "Step 2" (i.e. Step 2: Create SharePoint lists) each time for creating below five remaining SharePoint lists.
 
-	**B. Product feedback list**
+**B. Product feedback list**
 
-	*	List name: Product Feedback
-	*	Description: This list is used to capture product feedback from the app. Please ensure to create the list skeleton only and do not add any row values to the list.
+*	List name: Product Feedback
+*	Description: This list is used to capture product feedback from the app. Please ensure to create the list skeleton only and do not add any row values to the list.
 	
-		|     Name of column|Type|Comment|
-		   |---|---|---|
-		|     Store|Single line of Text|List of stores|
-		|     Customer Type|Single line of Text|Type of customer|
-		|     Product|Single line of Text|List of products|
-		|     Topic|Single line of Text|List of topics|
-		|     Comments|Multiple line of Text|Comments given by user|
-		|     Sentiment|Single line of Text|Sentiment of the user e.g.: Positive or Concern|
+|     Name of column|Type|Comment|
+|---|---|---|
+|     Store|Single line of Text|List of stores|
+|     Customer Type|Single line of Text|Type of customer|
+|     Product|Single line of Text|List of products|
+|     Topic|Single line of Text|List of topics|
+|     Comments|Multiple line of Text|Comments given by user|
+|     Sentiment|Single line of Text|Sentiment of the user e.g.: Positive or Concern|
 
-	**C. Customer type list**
+**C. Customer type list**
 
-	* List name: Customer Type
-	* Description: The list is used to populate Customer Type drop-down field.
+* List name: Customer Type
+* Description: The list is used to populate Customer Type drop-down field.
 
-		|   Name of column|Type|Comment|
-		 |---|---|---|
-		|   CustomerType|Single line of Text|Type of customers|
+|   Name of column|Type|Comment|
+|---|---|---|
+|   CustomerType|Single line of Text|Type of customers|
 
-
-	**D. Product list**
-	*	List Name: Product List
-	*	Description: The list is used to populate Product List drop-down field.
+**D. Product list**
+*	List Name: Product List
+*	Description: The list is used to populate Product List drop-down field.
 	
-		|     Name of column|Type|Comment|
-		   |---|---|---|
+|     Name of column|Type|Comment|
+|---|---|---|
 		|     ProductName|Single line of Text|List of the products|
 
-	**E. Store list**
-	* List Name: Store List
-	* Description: The list is used to populate Store List drop-down field.
+**E. Store list**
+* List Name: Store List
+* Description: The list is used to populate Store List drop-down field.
 	
-		|   Name of column|Type|Comment|
-		 |---|---|---|
-		|   StoreDescription|Single line of Text|List of stores|
+|   Name of column|Type|Comment|
+|---|---|---|
+|   StoreDescription|Single line of Text|List of stores|
 
-	**F. Topic list**
-	* List Name: Topic List
-	* Description: The list is used to populate Topic List drop-down field.
+**F. Topic list**
+* List Name: Topic List
+* Description: The list is used to populate Topic List drop-down field.
 		
-		|   Name of column|Type|Comment|
-		 |---|---|---|
-		|   TopicName|Single line of Text|List of topics|
+|   Name of column|Type|Comment|
+|---|---|---|
+|   TopicName|Single line of Text|List of topics|
  
 **Step 3:** Change Title name in SharePoint lists.
 
 **Note:** Please change Title name in each list as suggested in SharePoint list creation Step 2. (i.e. Step 2: Create SharePoint Lists)
 
 * Click on the Settings icon at the top right of the SharePoint list and click on the List Setting:
-	
-	
+		
 [[/Images/editsharepointtitlefield-part1.png|Edit SharePoint fields]]
 
 *	 Under the “Columns” section, click on the “Title” column under Column (click to edit).
@@ -173,15 +171,13 @@ We recommend to repeat this step after creating each list before adding columns.
 * Open Power Apps website [(Click here)](https://make.preview.powerapps.com/)
 	
 * Select Apps -> Import canvas app as shown below:
-	
-	
+		
 [[/Images/importpowerapps-part1.png|Import Power App]]
 	
 * Upload the zip package that you downloaded from "Step 1" via clicking on Upload button.
 
 * Click on the wrench icon present under ‘Action’ label to changes the name of the app. Change the name of the app and click on save:
-	
-	
+		
 [[/Images/importpowerapps-part4.png|Import Power App]]
 	
 * Click on import button at bottom.
@@ -230,44 +226,39 @@ We recommend to repeat this step after creating each list before adding columns.
 
 *	**Share PowerApp:** Admin needs to share the app to all individuals who will be using the app. For giving access of Associate Insights Power App, please follow below steps:
 
-	* Go to Power Apps website. [Click here](https://make.preview.powerapps.com/)
+* Go to Power Apps website. [Click here](https://make.preview.powerapps.com/)
 
-	* Click on the Apps from left hand menu bar, select the app which you have imported above in the first point second heading (i.e. "Importing Power Apps package") and click on the three dots.
+* Click on the Apps from left hand menu bar, select the app which you have imported above in the first point second heading (i.e. "Importing Power Apps package") and click on the three dots.
 
-	* After clicking on the three dot you will see more option menu, click on the Share option.	
+* After clicking on the three dot you will see more option menu, click on the Share option.	
 
-	* Now share the app by searching the name or typing email address then select the user. Check "Send an email invitation to new users" if you want to send email to the user.
+* Now share the app by searching the name or typing email address then select the user. Check "Send an email invitation to new users" if you want to send email to the user.
 	
 [[/Images/sharepowerapp-part3.png|Share Power App]]
 
-		Here you will have two options i.e. you can make a user as end user of the App or make a user as Co-owner of the App(Optional).
+Here you will have two options i.e. you can make a user as end user of the App or make a user as Co-owner of the App(Optional).
 		
-		**Make End User:**
-		
+**Make End User:**
 		
 [[/Images/sharepowerapp-part4.png|Share Power App]]
 		
-		**Make Co-owner:**
-		
+**Make Co-owner:**	
 		
 [[/Images/sharepowerapp-part5.png|Share Power App]]
 
 *	**Share SharePoint site:** Admin also needs to share the SharePoint site to all individuals who will be using the app. For giving access of SharePoint site, please follow below steps:
 
-	* Go to SharePoint site that is created above in the first point first heading first step (i.e. "Step 1: Create SharePoint site") and click on Settings icon at top right corner and click on the "Site permission":
-		
-		
+* Go to SharePoint site that is created above in the first point first heading first step (i.e. "Step 1: Create SharePoint site") and click on Settings icon at top right corner and click on the "Site permission":
+				
 [[/Images/sharesharepointsite-part1.png|Share SharePoint Site]]
 
+* Click on "Advanced Permissions settings".
 
-	* Click on "Advanced Permissions settings".
-
-	* Click on the Grant Members option from top menu bar and search the user name or type the email address of the user to whom you want to share the site.
-	
-		
+* Click on the Grant Members option from top menu bar and search the user name or type the email address of the user to whom you want to share the site.
+			
 [[/Images/sharesharepointsite-part2.png|Share SharePoint Site]]
 
-	**Note:** Once Admin share the app and SharePoint site and User/Co-owner access it for the first time it will ask for Allow/Deny SharePoint data source permission. User/Co-owner should click on "Allow" to use the app.
+**Note:** Once Admin share the app and SharePoint site and User/Co-owner access it for the first time it will ask for Allow/Deny SharePoint data source permission. User/Co-owner should click on "Allow" to use the app.
 	
 [[/Images/sharesharepointsite-part3.png|Share SharePoint Site]]
 
@@ -311,7 +302,7 @@ If you wish to set up a Power BI report that fetches product feedback data in va
 
 **1. Pre-requisites:**
 
-*	Download Power BI desktop from [Microsoft Store](https://www.microsoft.com/en-us/store/b/home).
+* Download Power BI desktop from [Microsoft Store](https://www.microsoft.com/en-us/store/b/home).
 
 * Proceed with these steps only after you have deployed the Associate Insights Power Apps:
 
