@@ -126,7 +126,7 @@ You can ignore this step if you already have a Microsoft Team where all required
 	
 |     Name of column|Type|Comment|
 |---|---|---|
-		|     ProductName|Single line of Text|List of the products|
+|     ProductName|Single line of Text|List of the products|
 
 **E. Store list**
 * List Name: Store List
