@@ -4,7 +4,7 @@ Please use the following guide to troubleshoot if there is any error in the app:
 
 **Generic possible issue**: The formula errors identified in the Power Apps even after the configuration and import.
 
-![troubleshootingguide-part1.png](/Wiki/Images/troubleshootingguide-part1.png)
+[[/Images/troubleshootingguide-part1.png| Troubleshoot formula]]
 
 **Reason:** Cannot find the data source.
 
@@ -16,7 +16,7 @@ Please use the following guide to troubleshoot if there is any error in the app:
 
 * **Step 3:** Compare the document column names with list column names:
 
-	![troubleshootingguide-part3.png](/Wiki/Images/troubleshootingguide-part3.png)
+[[Images/troubleshootingguide-part3.png|TSG solution]]
 
 
 * **Step 4:** If the column names are not matching update the list with the specified column names. The app will not work if the specified column/list names are not exactly same as specified.
