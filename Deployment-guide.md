@@ -1,4 +1,4 @@
-﻿**Prerequisites**
+## Prerequisites
 
 To begin, you will need:
  
@@ -35,107 +35,117 @@ This step is recommended if you want to set up a dedicated team of associates to
 _Note_: Before getting started on creating SharePoint list, please take a note of below points: 
 
 * SharePoint list name and columns should be named as-is for successful deployment. 
-* You will be required to add images while creating the SharePoint list. Please follow below instructions to upload the images: 
+* You can upload your company logo and app background images which you can set up in SharePoint list. In order to do so, please follow below instructions: 
 
-   * Upload the images to the Shared Documents (Documents folder) folder in the SharePoint site.
-   * Copy the image URL of the image that you just uploaded in Documents which will be like below (for getting URL first click on the name of uploaded image and then click on the View Original button at the top bar): 
-	"sharepointsitename"/Shared%20Documents/"uploaded image name with extension". _Example: If the uploaded image name is ‘XYZ.png’ then the image path will be: "sharepointsitename"/Shared%20Documents/XYZ.png_
-		
-**A. Application configuration list**
+   * Go to Documents in SharePoint site 
+   * Click Upload from the menu > Files > Upload the image 
+   * Click on the image name > select View Original menu > Copy the image URL from browser address bar (you will need this image URL later while configuring)
+   _For example: for uploaded image name is ‘fabrikam.png’ then image path would look like https://fabrikam.sharepoint.com/sites/AssociateInsights/Shared%20Documents/Shared%20Documents/fabrikam.png_
 
-*	List name: AppConfigurations
-*	Description: SharePoint list to store configurable values used in app screens like titles, labels, logos, etc. 
+Let's get started on creating the SharePoint lists: 
 
-* SharePoint list by default provides column named “Title”. You are required to modify column setting '	Require that this column contains information:' as 'No'. This is required to allow Power Apps to add/update the SharePoint list values. Please follow below instructions to change column settings: 
+### 1. AppConfigurations
 
-   * Click on the Settings icon at the top right of the SharePoint list and click on the List settings:
-		
-    [[/Images/editsharepointtitlefield-part1.png|Edit SharePoint fields]]
+SharePoint list to store configurable values used in app screens like title, label, logo, etc. 
 
-   * Under the “Columns” section, click on the “Title” column under Column (click to edit).
-	
-    [[/Images/editsharepointtitlefield-part3.png|Edit SharePoint title]]
-
-   * Change the column setting of 'Require that this column contains information:' to 'No'. By default SharePoint list keeps it 'Yes'.
-
-   * Rename the Title column name with the first column name as provided in each SharePoint list structure. In this case, it will be 'LabelName'. 
+* List name: **AppConfigurations**
 
 |	 Name of column|Type|Comment|
 |---|---|---|
-|  	LabelName|Single line of Text|Unique value for each label (renamed from Title)|
+|  	Title|Single line of Text|Unique value for each label|
 |  	LabelValue|Single line of Text|Values to configure the display UI for the application|
 |  	ImageURL|Picture|URL of the uploaded images for logo and background|
 
-*  List values: Label Name should be populated with below values. Label Values can be as per user requirement and Power Apps will display UI based on these values.
-
-|	   Sr. No.|LabelName|LabelValue|ImageURL|
+*  List values:
+   * Once the columns are created, please select + New to add entries in SharePoint list 
+   * Use the same name under Title column as provided
+   * Not applicable columns should be kept as blank
+  
+|	   Sr. No.|Title|LabelValue|ImageURL|
 |---|---|---|---|
-|	   1.|AppTitle|Title of the App|NA|
-|	   2.|AppTitle_BGColor|Background color of the header in hex code|NA|
-|	   3.|App_Logo|NA|URL of the logo of the app|
-|	   4.|App_BGImage|NA|URL of the background image of the app|
-|	   5.|Store_Title|Title text for the Store label|NA|
-|	   6.|Sentiment_Title|Title text for the Sentiment label|NA|
-|	   7.|CustomerType_Title|Title text for the Customer Type label|NA|
-|	   8.|Product_Title|Title text for the Product label|NA|
-|	   9.|TopicList_Title|Title text for the Topic label|NA|
-|	   10.|Comment_Title|Title text for the Tell us more comment box label|NA|
+|	   1.|AppTitle|Title of the App (e.g. Fabrikam Electronics) |Not applicable|
+|	   2.|AppTitle_BGColor|Background color of the header in hex code(e.g. #FFFFFF)|Not applicable|
+|	   3.|App_Logo|Not applicable|URL of the logo of the app (e.g. https://fabrikam.sharepoint.com/fabrikam.png)|
+|	   4.|App_BGImage|Not applicable|URL of the background image of the app (optional)|
+|	   5.|Store_Title|Title text for the Store label (e.g. *Store)|Not applicable|
+|	   6.|Sentiment_Title|Title text for the Sentiment label (e.g. *Sentiment)|Not applicable|
+|	   7.|CustomerType_Title|Title text for the Customer Type label (e.g. *Customer category)|Not applicable|
+|	   8.|Product_Title|Title text for the Product label (e.g. *Products)|Not applicable|
+|	   9.|TopicList_Title|Title text for the Topic label (e.g. *Topics)|Not applicable|
+|	   10.|Comment_Title|Title text for the Tell us more comment box label(e.g. *Tell us more)|Not applicable|
 
 **_Best Practice_**:
 * Please select a light color for ‘AppTitle_BGColor’.
 * Do not add any image for App_BGImage.
 * Please put asterisk mark before title text of Store label, Sentiment label, Customer Type label, Product label, Topic label and Tell us more comment box label to indicate the mandatory field.
 
-**Note:** The serial number given above in the table is only for pointing label name in the image below:
+**Note:** The serial number in above table refers each Title values:
 		
 [[/Images/powerapplistvaluespointingout.png|Power App list values]]
 
-**B. Product feedback list**
+### 2. Product Feedback SharePoint list
 
-*	List name: Product Feedback
-*	Description: This list is used to capture product feedback provided by the associates. Please ensure to create the list skeleton only and do not add any row values to the list.
-	
+Stores the feedback values provided by users. 
+
+*	List name: **Product Feedback**
+
 |     Name of column|Type|Comment|
 |---|---|---|
-|     Store|Single line of Text|List of stores (renamed from Title)|
+|     Title|Single line of Text|Name of selected store|
 |     Customer Type|Single line of Text|Type of customer|
-|     Product|Single line of Text|List of products|
-|     Topic|Single line of Text|List of topics|
-|     Comments|Multiple line of Text|Comments given by user|
-|     Sentiment|Single line of Text|Sentiment of the user e.g.: Positive or Concern|
+|     Product|Single line of Text|Name of selected product|
+|     Topic|Single line of Text|Name of selected topic|
+|     Comments|Multiple line of Text|User comments (max 250 characters)|
+|     Sentiment|Single line of Text|Sentiment of the user i.e. Positive or Concern|
 
-**C. Customer type list**
+### 3. Customer Type SharePoint list
+ 
+Stores value to be used in customer type drop-down field
 
-* List name: Customer Type
-* Description: The list is used to populate Customer Type drop-down field.
+* List name: **Customer Type**
 
 |   Name of column|Type|Comment|
 |---|---|---|
-|   CustomerType|Single line of Text|Type of customers (renamed from title)|
+|   Title|Single line of Text|Customer type (e.g. Consumer)|
 
-**D. Product list**
-*	List Name: Product List
-*	Description: The list is used to populate Product List drop-down field.
+*  List values:
+   * Once the column is created, please select + New to add entries in SharePoint list. 
+
+### 4. Product SharePoint list
+
+Stores value to be used in product drop-down field.
+
+*	List name: **Product List**
 	
 |     Name of column|Type|Comment|
 |---|---|---|
-|     ProductName|Single line of Text|List of the products (renamed from title)|
+|     Title|Single line of Text|Product name (e.g. Fabrikam MP3 player)|
 
-**E. Store list**
-* List Name: Store List
-* Description: The list is used to populate Store List drop-down field.
+*  List values:
+   * Once the column is created, please select + New to add entries in SharePoint list. 
+
+### 5. Store SharePoint list
+
+Stores values to be used in store drop-down field.
+
+* List Name: **Store List**
 	
 |   Name of column|Type|Comment|
 |---|---|---|
-|   StoreDescription|Single line of Text|List of stores (renamed from title)|
+|   Title|Single line of Text|Store name (e.g. Fabrikam Crossroads)|
 
-**F. Topic list**
+*  List values:
+   * Once the column is created, please select + New to add entries in SharePoint list. 
+
+### 6. Topic SharePoint list
+
+Stores values to be used in topic drop-down field.
+
 * List Name: Topic List
-* Description: The list is used to populate Topic List drop-down field.
-		
+	
 |   Name of column|Type|Comment|
 |---|---|---|
-|   TopicName|Single line of Text|List of topics (renamed from title)|
+|   Title|Single line of Text|Topic name (e.g. Product availability)|
  
 ## Step 3: Set up Power Apps package
 
