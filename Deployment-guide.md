@@ -181,11 +181,11 @@ Stores values to be used in topic drop-down field.
 
   * Search for SharePoint in the Data sources search box and click on the SharePoint to create connection.
   
-  * Enter the URL of created SharePoint site and click on connect.
+  * Enter the URL of created SharePoint site and click Connect.
 
   [[/Images/configuringapplication-part5.png|Configuring Application]]
 
-  * Choose the SharePoint lists you will need in the app and click on Connect:
+  * Select the SharePoint lists created in Step 2 and click Connect:
 
   * Save the app by going to File -> Save option:
 
