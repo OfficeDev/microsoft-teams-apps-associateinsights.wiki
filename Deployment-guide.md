@@ -5,23 +5,11 @@ To begin, you will need:
 * Power Apps Studio
 * SharePoint
 * Power BI
-* A copy of Associate Insights app package from GitHub repo [here](https://github.com/OfficeDev/microsoft-teams-apps-associateinsights)
+* A copy of Associate Insights app package from GitHub repo [here](https://github.com/OfficeDev/microsoft-teams-apps-associateinsights/blob/master/Deployment/AssociateInsights_PowerApp.zip)
 
-**Deployment of Associate Insights Power Apps:**
+## Step 1: Create SharePoint Site from Microsoft Teams
 
-Associate Insights application deployment to your Power Apps environment consists below 3 major steps:
-	
-1. Set up SharePoint data stores 
-
-2. Integrate Power Apps with connectors 
-
-3. Configure app to Teams 
-
-**1. Set up SharePoint data stores**
-
-**Step 1:**  Create SharePoint Site.
-
-You can ignore this step if you already have a Microsoft Team where all required members are added, as Teams will create the SharePoint site for each team. 
+This step is recommended if you want to set up a dedicated team of associates to access the Associate Insight Power App. If you already have a Team with all required members then you can ignore this step. 
 	
 * Open Teams desktop app or open [https://teams.microsoft.com/go#](https://teams.microsoft.com/go#)
 * Click on the **Teams** tab in the left menu bar.
@@ -35,45 +23,52 @@ You can ignore this step if you already have a Microsoft Team where all required
 *	Add any members that you may want to add in your newly created team and then close the popup tab.
 *	The team will get created successfully which will also create a SharePoint site of the same name.
 *	Enter the SharePoint URL [https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx](https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx)(replace the tenantname with your tenant name) in a browser and login using your SharePoint credentials. Check here and you will be able to see the SharePoint site of the same name under Site section.
-	
-[[/Images/sharepointsitenavigation.png|SharePoint site navigation]]
 
-**Step 2:** Create SharePoint lists.
-*	After completing Step 1 open the team SharePoint site or if you have existing one navigate to your SharePoint site(for existing site navigate to SharePoint portal [https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx](https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx)(replace the tenantname with your tenant name) and search for the Team name that you want to use. 
-*	Alternatively you can see your Team name under the Site section, click on it to open your SharePoint site).
+## Step 2: Create SharePoint list
 
-	Click on New > List:
+*	Search the SharePoint site (if you have followed step 1 then your SharePoint site name will be same as your team name) [https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx](https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx)(replace the tenantname with your tenant name) 
+*	Alternatively you can see your Team name under the Site section, click on it to open your SharePoint site.
+* Click on + New > List:
 
 [[/Images/createsharepointsitelist.png|Create SharePoint list]]
 
-**Important Note:** Please make sure to follow the same list names as mentioned below. You will notice that a default column named “Title” is added to the column list and is set as mandatory by default. Make sure to modify the Title field as “non mandatory” from List Settings option available under Settings button at the top right corner and rename it accordingly. **This needs to be done for each list that you create.** To make the title column non mandatory and rename it, please follow the "Step 3" (i.e. "Step 3: Change Title name in SharePoint lists") after creating each list and before adding any column in it.
+_Note_: Before getting started on creating SharePoint list, please take a note of below points: 
 
-**How to get the Image URL**
-* Upload the images to the Shared Documents (Documents folder) folder in the SharePoint site.
-* Copy the image URL of the image that you just uploaded in Documents which will be like below (for getting URL first click on the name of uploaded image and then click on the View Original button at the top bar): 
-	"sharepointsitename"/Shared%20Documents/"uploaded image name with extension".
+* SharePoint list name and columns should be named as-is for successful deployment. 
+* You will be required to add images while creating the SharePoint list. Please follow below instructions to upload the images: 
 
-* Now paste this URL in above ImageURL colomn for the respective image(i.e. App_Logo or App_BGImage).
-
-**Example:** If the uploaded image name is ‘XYZ.png’ then the image path will be: 
-		
-"sharepointsitename"/Shared%20Documents/XYZ.png
+   * Upload the images to the Shared Documents (Documents folder) folder in the SharePoint site.
+   * Copy the image URL of the image that you just uploaded in Documents which will be like below (for getting URL first click on the name of uploaded image and then click on the View Original button at the top bar): 
+	"sharepointsitename"/Shared%20Documents/"uploaded image name with extension". _Example: If the uploaded image name is ‘XYZ.png’ then the image path will be: "sharepointsitename"/Shared%20Documents/XYZ.png_
 		
 **A. Application configuration list**
 
 *	List name: AppConfigurations
 *	Description: SharePoint list to store configurable values used in app screens like titles, labels, logos, etc. 
-*	List structure:
- 
-    |	 Name of column|Type|Comment|
-    |---|---|---|
-    |  	LabelName|Single line of Text|Unique value for each label|
-    |  	LabelValue|Single line of Text|Values to configure the display UI for the application|
-    |  	ImageURL|Picture|URL of the uploaded images for logo and background|
+
+* SharePoint list by default provides column named “Title”. You are required to modify column setting '	Require that this column contains information:' as 'No'. This is required to allow Power Apps to add/update the SharePoint list values. Please follow below instructions to change column settings: 
+
+   * Click on the Settings icon at the top right of the SharePoint list and click on the List settings:
+		
+    [[/Images/editsharepointtitlefield-part1.png|Edit SharePoint fields]]
+
+   * Under the “Columns” section, click on the “Title” column under Column (click to edit).
+	
+    [[/Images/editsharepointtitlefield-part3.png|Edit SharePoint title]]
+
+   * Change the column setting of 'Require that this column contains information:' to 'No'. By default SharePoint list keeps it 'Yes'.
+
+   * Rename the Title column name with the first column name as provided in each SharePoint list structure. In this case, it will be 'LabelName'. 
+
+|	 Name of column|Type|Comment|
+|---|---|---|
+|  	LabelName|Single line of Text|Unique value for each label (renamed from Title)|
+|  	LabelValue|Single line of Text|Values to configure the display UI for the application|
+|  	ImageURL|Picture|URL of the uploaded images for logo and background|
 
 *  List values: Label Name should be populated with below values. Label Values can be as per user requirement and Power Apps will display UI based on these values.
 
-|	   Sr. No.|Label Name|Label Value|ImageURL|
+|	   Sr. No.|LabelName|LabelValue|ImageURL|
 |---|---|---|---|
 |	   1.|AppTitle|Title of the App|NA|
 |	   2.|AppTitle_BGColor|Background color of the header in hex code|NA|
@@ -95,16 +90,14 @@ You can ignore this step if you already have a Microsoft Team where all required
 		
 [[/Images/powerapplistvaluespointingout.png|Power App list values]]
 
-**Note:** Repeat "Step 2" (i.e. Step 2: Create SharePoint lists) each time for creating below five remaining SharePoint lists.
-
 **B. Product feedback list**
 
 *	List name: Product Feedback
-*	Description: This list is used to capture product feedback from the app. Please ensure to create the list skeleton only and do not add any row values to the list.
+*	Description: This list is used to capture product feedback provided by the associates. Please ensure to create the list skeleton only and do not add any row values to the list.
 	
 |     Name of column|Type|Comment|
 |---|---|---|
-|     Store|Single line of Text|List of stores|
+|     Store|Single line of Text|List of stores (renamed from Title)|
 |     Customer Type|Single line of Text|Type of customer|
 |     Product|Single line of Text|List of products|
 |     Topic|Single line of Text|List of topics|
@@ -118,7 +111,7 @@ You can ignore this step if you already have a Microsoft Team where all required
 
 |   Name of column|Type|Comment|
 |---|---|---|
-|   CustomerType|Single line of Text|Type of customers|
+|   CustomerType|Single line of Text|Type of customers (renamed from title)|
 
 **D. Product list**
 *	List Name: Product List
@@ -126,7 +119,7 @@ You can ignore this step if you already have a Microsoft Team where all required
 	
 |     Name of column|Type|Comment|
 |---|---|---|
-|     ProductName|Single line of Text|List of the products|
+|     ProductName|Single line of Text|List of the products (renamed from title)|
 
 **E. Store list**
 * List Name: Store List
@@ -134,7 +127,7 @@ You can ignore this step if you already have a Microsoft Team where all required
 	
 |   Name of column|Type|Comment|
 |---|---|---|
-|   StoreDescription|Single line of Text|List of stores|
+|   StoreDescription|Single line of Text|List of stores (renamed from title)|
 
 **F. Topic list**
 * List Name: Topic List
@@ -142,85 +135,55 @@ You can ignore this step if you already have a Microsoft Team where all required
 		
 |   Name of column|Type|Comment|
 |---|---|---|
-|   TopicName|Single line of Text|List of topics|
+|   TopicName|Single line of Text|List of topics (renamed from title)|
  
-**Step 3:** Change Title name in SharePoint lists.
+## Step 3: Set up Power Apps package
 
-**Note:** Please change Title name in each list as suggested in SharePoint list creation Step 2. (i.e. Step 2: Create SharePoint Lists)
+* Download the package from [here](https://github.com/OfficeDev/microsoft-teams-apps-associateinsights/blob/master/Deployment/AssociateInsights_PowerApp.zip) in your device.
 
-* Click on the Settings icon at the top right of the SharePoint list and click on the List Setting:
+* Import the package into the Power Apps environment:
+
+   * Open Power Apps website [(Click here)](https://make.preview.powerapps.com/)
+	
+   * Select Apps -> Import canvas app as shown below:
 		
-[[/Images/editsharepointtitlefield-part1.png|Edit SharePoint fields]]
-
-*	 Under the “Columns” section, click on the “Title” column under Column (click to edit).
+   [[/Images/importpowerapps-part1.png|Import Power App]]
 	
-[[/Images/editsharepointtitlefield-part3.png|Edit SharePoint title]]
+   * Upload the zip package (that you downloaded) via clicking on Upload button.
 
-* Now change Title name in each list as suggested in SharePoint list creation step (Step 2), Make sure to select “No” under “Require that this column contains information”  and click “Ok” at the bottom.
-
-[[/Images/editsharepointtitlefield-part5.png|Edit SharePoint title]]
-
-We recommend to repeat this step after creating each list before adding columns. This is must for the application to work correctly as described.
-
-**2. Importing Power Apps Package**
-
-**Step 1:** Download the package. [Click here](/Package/Associate_Insights_App-PowerApps_Studio_Package.zip) and then click on "Download" button.
-
-**Step 2:** Import the package into the Power Apps environment:
-
-* Open Power Apps website [(Click here)](https://make.preview.powerapps.com/)
-	
-* Select Apps -> Import canvas app as shown below:
+   * Click on the wrench icon present under ‘Action’ label to changes the name of the app. Change the name of the app and click on save:
 		
-[[/Images/importpowerapps-part1.png|Import Power App]]
+   [[/Images/importpowerapps-part4.png|Import Power App]]
 	
-* Upload the zip package that you downloaded from "Step 1" via clicking on Upload button.
-
-* Click on the wrench icon present under ‘Action’ label to changes the name of the app. Change the name of the app and click on save:
-		
-[[/Images/importpowerapps-part4.png|Import Power App]]
+  * Click on import button at bottom and check if imported successfully 
 	
-* Click on import button at bottom.
-	
-* You will see a successful image as below:
-	
-[[/Images/importpowerapps-part6.png|Import Power App]]
+  [[/Images/importpowerapps-part6.png|Import Power App]]
 
-	_**Note:**_ _The package is imported successfully._
+  * Click on the ‘Open App’ which is present in the first sentence "Open and test your app in the Power Apps Studio" under heading "Next steps ..." to open the app in edit mode.
 
-**3. Configuring Application**
+  * After the app opens in edit mode, go to data source tab as below:
 
- **Step 1:** Click on the ‘Open App’ which is present in the first sentence "Open and test your app in the Power Apps Studio" under heading "Next steps ..." to open the app in edit mode.
+  [[/Images/configuringapplication-part2.png|Configuring Application]]
 
-**Step 2:** After the app opens in edit mode, go to data source tab as below:
+  * Remove the existing SharePoint lists (if shown):
 
-[[/Images/configuringapplication-part2.png|Configuring Application]]
+  [[/Images/configuringapplication-part3.png|Configuring Application]]
 
-**Step 3:** Remove the existing SharePoint lists:
+  * Search for SharePoint in the Data sources search box and click on the SharePoint to create connection.
+  
+  * Enter the URL of created SharePoint site and click on connect.
 
-[[/Images/configuringapplication-part3.png|Configuring Application]]
+  [[/Images/configuringapplication-part5.png|Configuring Application]]
 
-**Step 4:** Search for SharePoint in the Data sources search box and click on the SharePoint to create connection.
+  * Choose the SharePoint lists you will need in the app and click on Connect:
 
-[[/Images/configuringapplication-part4.png|Configuring Application]]
+  * Save the app by going to File -> Save option:
 
-**Step 5:** Enter the URL of created SharePoint site and click on connect.
+  * Publish the app and close the app.
 
-[[/Images/configuringapplication-part5.png|Configuring Application]]
+**Troubleshooting Guide:** [See Documentation](Troubleshooting)
 
-**Step 6:** Choose the SharePoint lists you will need in the app and click on Connect:
-
-[[/Images/configuringapplication-part6.png|Configuring Application]]
-
-**Step 7:** Save the app by going to File -> Save option:
-
-[[/Images/configuringapplication-part7.png|Configuring Application]]
-
-**Step 8:** Publish the app and close the app.
-
-**Troubleshooting Guide:** [See Documentation](/Wiki/Troubleshooting.md)
-
-**Conclusion:** The Associate Insights application is customized and deployed to your workspace. This can be further integrated in Microsoft Teams channel.
+**Conclusion:** The Associate Insights application is customized and deployed to your work-space. This can be further integrated in Microsoft Teams channel.
 
 **2. Share the Power App and SharePoint Site:** Give access of Associate Insights Power App and SharePoint Site to appropriate users.
 
