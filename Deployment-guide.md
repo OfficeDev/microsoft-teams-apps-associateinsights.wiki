@@ -193,7 +193,7 @@ Stores values to be used in topic drop-down field.
 
 **Troubleshooting Guide:** [See Documentation](Troubleshooting)
 
-**Conclusion:** The Associate Insights application is customized and deployed to your work-space. This can be further integrated in Microsoft Teams channel.
+**Conclusion:** The Associate Insights application is customized and deployed to your Power Apps workspace. This can be further integrated in Microsoft Teams channel.
 
 ## Step 4: Share the Power App and SharePoint site to other users
 
@@ -220,7 +220,7 @@ Here you will have two options i.e. you can make a user as end user of the App o
 		
 [[/Images/sharepowerapp-part5.png|Share Power App]]
 
-### 6. Share SharePoint list
+### 2. Share SharePoint site
  Admin also needs to share the SharePoint site to all individuals who will be using the app. For giving access of SharePoint site, please follow below steps:
 
 * Go to SharePoint site that is created above in the first point first heading first step (i.e. "Step 1: Create SharePoint site") and click on Settings icon at top right corner and click on the "Site permission":
@@ -233,37 +233,36 @@ Here you will have two options i.e. you can make a user as end user of the App o
 			
 [[/Images/sharesharepointsite-part2.png|Share SharePoint Site]]
 
-**Note:** Once Admin share the app and SharePoint site and User/Co-owner access it for the first time it will ask for Allow/Deny SharePoint data source permission. User/Co-owner should click on "Allow" to use the app.
+**Note:** Every user accessing the app for the first time will be prompted to provide permissions to the App to access the SharePoint source. User should click on 'Allow' to proceed ahead.
 	
 [[/Images/sharesharepointsite-part3.png|Share SharePoint Site]]
 
-**3. Export Teams Package:** Export Teams package to install the app in the Teams's channel. Please follow below step:
-				
-Open  Power Apps website [Click here](https://make.preview.powerapps.com).  Go to Apps menu in the left menu bar and you will be able to see the app you have imported. Select the imported app, click on Add to Teams and then click on "Download App" to download the app to your local computer (or [Click here](/Package/Associate_Insights_App-Teams_Package.zip) and then click on Download to download zip folder directly):
+## Step 5: Enable Power App to be access from Microsoft Teams
+Please follow the steps outlined below to export the app package and add it as a channel tab:
 
+### 1. Export Teams Package 
+* Go to Power Apps [website](https://make.preview.powerapps.com/).
+* Go to Apps menu in the left menu bar and you will be able to see the app you have imported. 
+* Select the imported app, click on Add to Teams and then click on "Download App" to download the app or [Click here](/Package/Associate_Insights_App-Teams_Package.zip) and then click on Download to download zip folder directly
 [[/Images/exportteamspackage.png|Export Teams package]]
 
-**4. Add App to Teams's Channel:** Add the exported package in the Teams to consume by the users. Please follow the below steps:
+### 2. Add the Power App as a tab in a Teams channel
 
-**Step 1:** Go to Teams -> Apps (in the left menu) -> Upload a Custom App. Select the downloaded zip package from the previous step and click on "Open".
+*Go to Teams -> Apps (in the left menu) -> Upload a Custom App. Select the downloaded zip package from the previous step and click on "Open".
 	
 [[/Images/addtoteams-part1.png|Add to Teams]]
 	
-**Step 2:** After you click on Open you can install the app Teams's Channel. After you click on "Add to Teams" one pop-up will open in that you can select the appropriate channel and then click on add:
+*Select 'Add to a team'. On click, Teams will prompt you to select the channel in which you want to add this app. Select the appropriate channel and then click on Add.
 
 [[/Images/addtoteams-part2.png|Add to Teams]]
 
-Add app to appropriate channel by searching the channel name:
-
 [[/Images/addtoteams-part3.png|Add to Teams]]
 
-App added to Teams's channel successfully.
+**Note for accessing the app in Teams mobile app:** By default, users will be redirected to the Power App website when accessing the tab through Teams mobile. Users on iOS will be able to change the default behavior by clicking on the three dots beside the channel tab name and click 'Open' to open the app in Teams.
 
-**Note for using app in mobile Teams:** Once app added to Teams's channel successfully and end user wants to use it in mobile Teams app then he/she needs go to channel and then click on 3 dots beside the app title and click on Open to open the app in mobile Teams itself.
+**Conclusion:** Once the app is opened, all the configurable information will be read from AppConfigurations SharePoint list and other SharePoint lists namely Store List, Customer Type, Product List, Topic List will be the source of the drop-down fields.
 
-**Conclusion:** Once the app is opened, AppConfigurations(SharePoint list) will bring all the configurable information i.e. AppLogo, AppTitle, AppHeaderBGColor, AppBGColor, etc and other SharePoint list: Store List, Customer Type, Product List, Topic List will bring values for their respective drop-downs.
-
-**Note: Below steps are the optional for setting up Power BI report.**
+## Step 6: Set up PowerBI report to analyse insights from the app (Optional)
 
 If you wish to set up a Power BI report that fetches product feedback data in various tiles and charts with filter option, submitted by the Associate Insights app then only proceed with below steps.
 
