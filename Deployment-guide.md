@@ -74,10 +74,10 @@ SharePoint list to store configurable values used in app screens like title, lab
 |	   9.|TopicList_Title|Title text for the Topic label (e.g. *Topics)|Not applicable|
 |	   10.|Comment_Title|Title text for the Tell us more comment box label(e.g. *Tell us more)|Not applicable|
 
-**_Best Practice_**:
+**_Best Practices_**:
 * Please select a light color for ‘AppTitle_BGColor’.
-* Do not add any image for App_BGImage.
-* Please put asterisk mark before title text of Store label, Sentiment label, Customer Type label, Product label, Topic label and Tell us more comment box label to indicate the mandatory field.
+* We recommend to not add any image for App_BGImage for the best user experience.
+* Please add an asterisk mark before each field label to indicate mandatory fields. By default, all fields are mandatory.
 
 **Note:** The serial number in above table refers each Title values:
 		
@@ -195,17 +195,18 @@ Stores values to be used in topic drop-down field.
 
 **Conclusion:** The Associate Insights application is customized and deployed to your work-space. This can be further integrated in Microsoft Teams channel.
 
-**2. Share the Power App and SharePoint Site:** Give access of Associate Insights Power App and SharePoint Site to appropriate users.
+## Step 4: Share the Power App and SharePoint site to other users
 
-*	**Share PowerApp:** Admin needs to share the app to all individuals who will be using the app. For giving access of Associate Insights Power App, please follow below steps:
+### 1. Share Power App
+Admin needs to share the app to all individuals who will be using the app. Please follow the steps outlined below to share the Power App:
 
-* Go to Power Apps website. [Click here](https://make.preview.powerapps.com/)
+* Go to Power Apps [website](https://make.preview.powerapps.com/).
 
-* Click on the Apps from left hand menu bar, select the app which you have imported above in the first point second heading (i.e. "Importing Power Apps package") and click on the three dots.
+* Click on Apps from left hand menu bar, select the app which you have imported in previous step (i.e. "Importing Power Apps package") and click on the three dots.
 
-* After clicking on the three dot you will see more option menu, click on the Share option.	
+* On click, you will see more option menu, click on the Share option.	
 
-* Now share the app by searching the name or typing email address then select the user. Check "Send an email invitation to new users" if you want to send email to the user.
+* Select a user by searching the name or typing email address. You can add multiple users at the same time. Check "Send an email invitation to new users" if you want the users to be notified with the App link.
 	
 [[/Images/sharepowerapp-part3.png|Share Power App]]
 
@@ -219,7 +220,8 @@ Here you will have two options i.e. you can make a user as end user of the App o
 		
 [[/Images/sharepowerapp-part5.png|Share Power App]]
 
-*	**Share SharePoint site:** Admin also needs to share the SharePoint site to all individuals who will be using the app. For giving access of SharePoint site, please follow below steps:
+### 6. Share SharePoint list
+ Admin also needs to share the SharePoint site to all individuals who will be using the app. For giving access of SharePoint site, please follow below steps:
 
 * Go to SharePoint site that is created above in the first point first heading first step (i.e. "Step 1: Create SharePoint site") and click on Settings icon at top right corner and click on the "Site permission":
 				
