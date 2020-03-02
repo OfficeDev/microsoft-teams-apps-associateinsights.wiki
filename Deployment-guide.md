@@ -7,7 +7,7 @@ To begin, you will need:
 * Power BI
 * A copy of Associate Insights app package from GitHub repo [here](https://github.com/OfficeDev/microsoft-teams-apps-associateinsights/blob/master/Deployment/AssociateInsights_PowerApps.zip)
 
-## Step 1: Create SharePoint Site from Microsoft Teams
+## Step 1: Create SharePoint site from Microsoft Teams
 
 This step is recommended if you want to set up a dedicated team of associates to access the Associate Insight Power App. If you already have a Team with all required members then you can ignore this step. 
 	
