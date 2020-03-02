@@ -17,12 +17,12 @@ This step is recommended if you want to set up a dedicated team of associates to
 
 [[/Images/joinorcreateteam.png|Join or create Team]]
 
-*	In the resulting popup, select **Build your team from scratch**..
-*	In the popup to select type of the team, select **Private**..
-*	Enter the team details such as Team name and description and click **Next** to create the team. 
-*	Add any members that you may want to add in your newly created team and then close the popup tab.
-*	The team will get created successfully which will also create a SharePoint site of the same name.
-*	Enter the SharePoint URL [https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx](https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx)(replace the tenantname with your tenant name) in a browser and login using your SharePoint credentials. Check here and you will be able to see the SharePoint site of the same name under Site section.
+*	In the resulting popup, select **Build your team from scratch**
+*	In the popup to select type of the team, select **Private**
+*	Enter the team details such as Team name and description and click **Next** to create the team
+*	Add any members that you may want to add in your newly created team and then close the popup tab
+*	The team will get created successfully which will also create a SharePoint site of the same name
+*	Enter the SharePoint URL [https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx](https://{tenantname}.sharepoint.com/_layouts/15/sharepoint.aspx)(replace the tenantname with your tenant name) in a browser and login using your SharePoint credentials. Check here and you will be able to see the SharePoint site of the same name under Site section
 
 ## Step 2: Create SharePoint list
 
