@@ -348,37 +348,43 @@ If you wish to set up a Power BI report that can help to analyse and derive insi
 
 [[/Images/sharepowerbireport-part.png|Share PowerBI Dashboard]]
 
-* After clicking on share icon you will see a side window (i.e. Share report) where you can add users by searching their name or email id and click on the share.
+* After clicking on share icon you will see a side window (i.e. Share report) where you can add users by using their names or email ids and click on Share.
 
-**7. Add Power BI Report to Teams's Channel:** Add the Power BI Dashboard to Teams's Channel that we have created in second point(i.e. "2. Deployment of Associate Insights Power BI"). If you have published your Power BI Dashboard in second point second heading fourteenth step (i.e. "Step 14: Click on Publish to publish your Power BI Dashboard") then only follow these steps otherwise first publish Power BI Dashboard:
+### 5. Add Power BI report to Teams channel
 
-**Step 1:** Go to the Teams channel in which you want to add the Power BI Dashboard and click on "+" icon from top:
+Please ensure you have published the Power BI report as explained in last step before going ahead with the next steps.
+
+* Navigate to the Teams channel in which you want to add the Power BI Dashboard and click on "+" icon from top.
 	
 [[/Images/addpowerbidashboard-part1.png|Add PowerBI Dashboard to Teams]]
 
-**Step 2:** After click on "+" icon it should open a pop-up, in that pop-up search for Power BI and click on it:
+* On click of "+" icon it should open a pop-up. Search for Power BI in the pop-up and click on it.
 	
 [[/Images/addpowerbidashboard-part2.png|Add PowerBI Dashboard to Teams]]
 
-**Step 3:** After you click on the Power BI icon it should open the below pop-up, in that pop-up search for the published Power BI Dashboard name and click on it and save it:
+* After you click on Power BI icon it should open the below pop-up. Search for the published Power BI Dashboard and click on it and Save.
 	
 [[/Images/addpowerbidashboard-part3.png|Add PowerBI Dashboard to Teams]]
 
-**Step 4:** After saving the tab it will open the Power BI Dashboard in the Teams's channel like below:
+* After saving the tab it will open the Power BI Dashboard in the Teams's channel like below.
 	
 [[/Images/addpowerbidashboard-part4.png|Add PowerBI Dashboard to Teams]]
 
-**8. Set auto refresh frequency of Power BI report:** You need to set refresh frequency of Power BI report to see the updated data published Power BI report in the Teams channel. Please follow the below steps:
+### 6. Set auto refresh frequency of Power BI report
+It is recommended to set auto refresh frequency of Power BI report to see the updated data published Power BI report in the Teams channel. Please follow the below steps:
 
-**Step 1:** Go to Power BI portal. [Click here](http://msit.powerbi.com/)
+* Navigate to the Power BI [portal](http://msit.powerbi.com/).
 
-**Step 2:** Now expand My workspace and select published report under Datasets heading and expand Data source credentials and click on "Edit credentials":
+* Now expand My workspace and select published report under Datasets section.
 
+* Expand Data source credentials and click on "Edit credentials".
 
 [[/Images/powerbirefresh-part1.png|Refresh PowerBI report]]
 
-**Step 3:** After you click on Edit credentials that ideally it should open a sign in window. After signed in successfully expand the Scheduled refresh and press the Off/On toggle button so it will become On then click on "Add another time" to set the refresh frequency as per your choice(Select the Refresh frequency and Time zone as appropriate).
+* After you click on Edit credentials, it should open a sign in window. After signing in successfully, expand the Scheduled refresh setting and enable it. 
+
+* Click on "Add another time" to set the refresh frequency as per your choice(Select the Refresh frequency and Time zone as appropriate).
 
 [[/Images/powerbirefresh-part2.png|Refresh PowerBI report]]
 
-**Note:** You can set upto 9 different time for Scheduled refresh considering 30 minutes difference for each.
+This concludes the deployment of Associate Insights Power App and associated Power BI report.
