@@ -272,6 +272,8 @@ If you wish to set up a Power BI report that can help to analyse and derive insi
 
 * Publish the report
 
+* Add as a tab in Teams
+
 ### 1. Pre-requisites
 
 * Download Power BI desktop from [Microsoft Store](https://www.microsoft.com/en-us/download/details.aspx?id=58494).
@@ -310,7 +312,7 @@ If you wish to set up a Power BI report that can help to analyse and derive insi
 
 *  Select the correct list. If you are fixing the error from “ProductFeedback” query on the left hand Queries window, select “ProductFeedback” list. If you are fixing the error on “AppConfigurations” query, select the “AppConfigurations” list. Click on the “Table” against the correct list for the each of the queries.
 
-**Step 12:**  This should bring the “Navigation” and “Renamed Columns” step back and the error should go away and you should see the data in the tables.
+*  This should bring the “Navigation” and “Renamed Columns” step back and the error should go away and you should see the data in the tables.
 
 [[/Images/powerbidashboardimplementation-part2.png|PowerBI Dashboard]]
 
@@ -325,30 +327,28 @@ If you wish to set up a Power BI report that can help to analyse and derive insi
 
 * In a similar way if detail table shows an error then click on "Edit Queries" again and select the "Product Feedback" data table and rename Title column as "Store".
 
-**3. Publish to Service:**
+### 3. Publish the report
 
-**Step 1:** Click on Publish to publish your Power BI Dashboard:
+* Click on Publish to publish your Power BI Dashboard to the Power BI service.
 	
 [[/Images/powerbidashboardimplementation-part12.png|PowerBI Dashboard]]
 
-
-**Step 2:** After click on publish select the appropriate channel in which you want to publish the report. (We recommand to publish it in "My Workspace")
+* On click, select the appropriate O365 group in which you want to publish the report.
 
 [[/Images/powerbidashboardimplementation-part13.png|PowerBI Dashboard]]
 
 
 **Conclusion:** The Associate Insights Power BI Dashboard is customized successfully. This can be further integrated in Microsoft Teams channel.
 
-**6. Share Power BI Report:**
+### 4. Share the Power BI report
 
-**Step 1:** Go to Power BI portal. [Click here](https://msit.powerbi.com/)
+* Go to Power BI [portal](https://msit.powerbi.com/).
 
-**Step 2:** Click on My workspace -> click on the report name that you have published in the previous step -> click on share icon:
+* Click on My workspace -> click on the report name that you have published in the previous step -> click on share icon:
 
 [[/Images/sharepowerbireport-part.png|Share PowerBI Dashboard]]
 
-
-**Step 3:** After clicking on share icon you will see a side window (i.e. Share report) where you can add users by searching their name or email id and click on the share.
+* After clicking on share icon you will see a side window (i.e. Share report) where you can add users by searching their name or email id and click on the share.
 
 **7. Add Power BI Report to Teams's Channel:** Add the Power BI Dashboard to Teams's Channel that we have created in second point(i.e. "2. Deployment of Associate Insights Power BI"). If you have published your Power BI Dashboard in second point second heading fourteenth step (i.e. "Step 14: Click on Publish to publish your Power BI Dashboard") then only follow these steps otherwise first publish Power BI Dashboard:
 
