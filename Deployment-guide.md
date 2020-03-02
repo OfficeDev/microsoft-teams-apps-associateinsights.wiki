@@ -262,76 +262,68 @@ Please follow the steps outlined below to export the app package and add it as a
 
 **Conclusion:** Once the app is opened, all the configurable information will be read from AppConfigurations SharePoint list and other SharePoint lists namely Store List, Customer Type, Product List, Topic List will be the source of the drop-down fields.
 
-## Step 6: Set up PowerBI report to analyse insights from the app (Optional)
+## Step 6: Set up Power BI report to analyse insights from the app (Optional)
 
-If you wish to set up a Power BI report that fetches product feedback data in various tiles and charts with filter option, submitted by the Associate Insights app then only proceed with below steps.
-
-**5. Deployment of Associate Insights Power BI Report:** The purpose of the Power BI dashboard is to see the consolidated, graph representation and filtration of the data. Associate Insights Power BI deployment to your environment consists of following three steps:
+If you wish to set up a Power BI report that can help to analyse and derive insights for decision making then proceed with the steps outlined below.
 	
-1. Pre-requisites.
+* Pre-requisites
 
-2. Configuring Power BI.
+* Configuring Power BI
 
-3. Publish to Service.
+* Publish the report
 
-**1. Pre-requisites:**
+### 1. Pre-requisites
 
-* Download Power BI desktop from [Microsoft Store](https://www.microsoft.com/en-us/store/b/home).
+* Download Power BI desktop from [Microsoft Store](https://www.microsoft.com/en-us/download/details.aspx?id=58494).
 
-* Proceed with these steps only after you have deployed the Associate Insights Power Apps:
+* Ensure the Power App is deployed.
 
-**2. Configuring Power BI:**
+### 2. Configuring Power BI
 
-**Step 1:** Download the Power BI package to your local folder. [Click here](/Package/Associate_Insights_Power_BI.pbix) and then click on "Download" button.
+* Download the Power BI package which contains the sample report to your local folder. [Click here](/Package/Associate_Insights_Power_BI.pbix) and then click on "Download" button.
 
-**Step 2:** Open the Power BI file and click on “Edit Queries” from the “Home” menu at the top:	
-
-**Step 3:** That should open up the “Edit Queries” screen like below and click on the “Data Source Settings” from the at top:
-
+* Open the Power BI file in Power BI desktop and click on “Edit Queries” from the “Home” menu at the top and click on the “Data Source Settings”.
 
 [[/Images/powerbidashboardimplementation-part2.png|PowerBI Dashboard]]
 
-**Step 4:** Click on “Change Source” from the modal dialog box:
+* Click on “Change Source” from the modal dialog box:
 
 [[/Images/powerbidashboardimplementation-part3.png|PowerBI Dashboard]]
 
-**Step 5:**  Click on “Change Source” from the modal dialog box then update the SharePoint URL and click on OK and then Close buttons:
+*  Click on “Change Source” from the modal dialog box then update the SharePoint URL and click on OK and then click Close buttons:
 
 [[/Images/powerbidashboardimplementation-part4.png|PowerBI Dashboard]]
 
-**Step 6:**  After you update the SharePoint URL you will see an error for “Edit Credentials”, click on the “Edit Credentials” and choose “Microsoft Account” from the Authentication pop up, select the site from the drop-down “Select which level to apply these settings to” and click “Sign In”:
+*  After you update the SharePoint URL you will see an error for “Edit Credentials”, click on the “Edit Credentials” and choose “Microsoft Account” from the Authentication pop up, select the site from the drop-down “Select which level to apply these settings to” and click “Sign In”:
 
 [[/Images/powerbidashboardimplementation-part5.png|PowerBI Dashboard]]
 
-**Step 7:**  After clicking on "Sign In" it should ideally open up a modal window asking you to select your User ID or enter User ID.
+*  After clicking on "Sign In" it should ideally open up a modal window asking you to select your User ID or enter User ID. Select your User ID and click “Connect”.
 
-**Step 8:**  Upon selecting your User ID click “Connect”.
-
-**Step 9:**  After clicking connect, you will ideally see an error. This is normal. Select the Queries on the left hand side where there is an error. Under the “Query Settings” pane on the right hand side, delete the steps “Navigation” and “Renamed Columns” (ideally except the source).
+*  After clicking connect, you will ideally see an error. This is normal. Select the Queries on the left hand side where there is an error. Under the “Query Settings” pane on the right hand side, delete the steps “Navigation” and “Renamed Columns” (ideally except the source).
 
 [[/Images/powerbidashboardimplementation-part8.png|PowerBI Dashboard]]
 
-**Step 10:**  Now the source should populate with all the lists from the SharePoint site.
+*  Now the source should populate with all the lists from the SharePoint site.
 
 [[/Images/powerbidashboardimplementation-part9.png|PowerBI Dashboard]]
 
-**Step 11:**  Select the correct list. If you are fixing the error from “ProductFeedback” query on the left hand Queries window, select “ProductFeedback” list. If you fixing the error on “AppConfigurations” query, select the “AppConfigurations” list. Click on the “Table” against the correct list for the each of the queries.
+*  Select the correct list. If you are fixing the error from “ProductFeedback” query on the left hand Queries window, select “ProductFeedback” list. If you are fixing the error on “AppConfigurations” query, select the “AppConfigurations” list. Click on the “Table” against the correct list for the each of the queries.
 
 **Step 12:**  This should bring the “Navigation” and “Renamed Columns” step back and the error should go away and you should see the data in the tables.
 
 [[/Images/powerbidashboardimplementation-part2.png|PowerBI Dashboard]]
 
-**Step 13:**  Once you eliminate errors from both the queries, click “Close and Apply” under the Home menu up at the top. You should see the query change being applied and the report should point to the SharePoint list you created.
+*  Once you eliminate errors from both the queries, click “Close and Apply” under the Home menu up at the top. You should see the query change being applied and the report should point to the SharePoint list you created.
 
 [[/Images/powerbidashboardimplementation-part11.png|PowerBI Dashboard]]
 
 
-**Step 14:**  If still app title shows error icon at top then again go to "Edit Queries" at top menu bar and select the AppConfigurations table then rename the Title column as "Label Name" and click on "Close and Apply" from top menu bar. See below image:
+*  If app title shows error icon at top then click on "Edit Queries" again and select the AppConfigurations table and rename the Title column as "Label Name" and click on "Close and Apply" from top menu bar.
 
 [[/Images/powerbidashboardimplementation-part14.png|PowerBI Dashboard]]
 
-
-In a similar way if detail table shows error icon then again go to "Edit Queries" at top menu bar and select the "Product Feedback" data table and rename Title column as "Store".
+* In a similar way if detail table shows an error then click on "Edit Queries" again and select the "Product Feedback" data table and rename Title column as "Store".
 
 **3. Publish to Service:**
 
