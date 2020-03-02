@@ -171,6 +171,8 @@ Stores values to be used in topic drop-down field.
 
   * Click on the ‘Open App’ which is present in the first sentence "Open and test your app in the Power Apps Studio" under heading "Next steps ..." to open the app in edit mode.
 
+  * Please provide consent to use SharePoint connectors.
+
   * After the app opens in edit mode, go to data source tab as below:
 
   [[/Images/configuringapplication-part2.png|Configuring Application]]
@@ -185,7 +187,9 @@ Stores values to be used in topic drop-down field.
 
   [[/Images/configuringapplication-part5.png|Configuring Application]]
 
-  * Select the SharePoint lists created in Step 2 and click Connect:
+  * Select the SharePoint lists created in Step 2 and click Connect. 
+
+  * Go to Tree View > App > Click on ... > Run OnStart
 
   * Save the app by going to File -> Save option:
 
