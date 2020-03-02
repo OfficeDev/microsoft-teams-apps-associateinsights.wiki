@@ -5,7 +5,7 @@ To begin, you will need:
 * Power Apps Studio
 * SharePoint
 * Power BI
-* A copy of Associate Insights app package from GitHub repo [here](https://github.com/OfficeDev/microsoft-teams-apps-associateinsights/blob/master/Deployment/AssociateInsights_PowerApp.zip)
+* A copy of Associate Insights app package from GitHub repo [here](https://github.com/OfficeDev/microsoft-teams-apps-associateinsights/blob/master/Deployment/AssociateInsights_PowerApps.zip)
 
 ## Step 1: Create SharePoint Site from Microsoft Teams
 
@@ -149,7 +149,7 @@ Stores values to be used in topic drop-down field.
  
 ## Step 3: Set up Power Apps package
 
-* Download the package from [here](https://github.com/OfficeDev/microsoft-teams-apps-associateinsights/blob/master/Deployment/AssociateInsights_PowerApp.zip) in your device.
+* Download the package from [here](https://github.com/OfficeDev/microsoft-teams-apps-associateinsights/blob/master/Deployment/AssociateInsights_PowerApps.zip) in your device.
 
 * Import the package into the Power Apps environment:
 
