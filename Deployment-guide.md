@@ -46,19 +46,19 @@ Let's get started on creating the SharePoint lists:
 
 ### 1. AppConfigurations
 
-SharePoint list to store configurable values used in app screens like title, label, logo, etc. 
+SharePoint list to store configurable values used in app screens like title, label, logo, etc. Please use the List name as provided and add the columns from below table. 
 
 * List name: **AppConfigurations**
 
 |	 Name of column|Type|Comment|
 |---|---|---|
-|  	Title|Single line of Text|Unique value for each label|
+|  	Title|Single line of Text|Unique value for each label (created by default and no updates are required)|
 |  	LabelValue|Single line of Text|Values to configure the display UI for the application|
 |  	ImageURL|Picture|URL of the uploaded images for logo and background|
 
 *  List values:
    * Once the columns are created, please select + New to add entries in SharePoint list 
-   * Use the same name under Title column as provided
+   * Use the same name under Title column as provided. LabelValue and ImageURL needs to be added by you.
    * Not applicable columns should be kept as blank
   
 |	   Sr. No.|Title|LabelValue|ImageURL|
