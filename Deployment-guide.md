@@ -241,7 +241,7 @@ Here you will have two options i.e. you can make a user as end user of the App o
 	
 [[/Images/sharesharepointsite-part3.png|Share SharePoint Site]]
 
-## Step 5: Enable Power App to be access from Microsoft Teams
+## Step 5: Enable Power App to be accessed from Microsoft Teams
 Please follow the steps outlined below to export the app package and add it as a channel tab:
 
 ### 1. Export Teams Package 
@@ -250,7 +250,7 @@ Please follow the steps outlined below to export the app package and add it as a
 * Select the imported app, click on Add to Teams and then click on "Download App" to download the app or [Click here](/Package/Associate_Insights_App-Teams_Package.zip) and then click on Download to download zip folder directly
 [[/Images/exportteamspackage.png|Export Teams package]]
 
-### 2. Add the Power App as a tab in a Teams channel
+### 2. Add the Power App as a tab in a team channel
 
 *Go to Teams -> Apps (in the left menu) -> Upload a Custom App. Select the downloaded zip package from the previous step and click on "Open".
 	
@@ -354,7 +354,7 @@ If you wish to set up a Power BI report that can help to analyse and derive insi
 
 * After clicking on share icon you will see a side window (i.e. Share report) where you can add users by using their names or email ids and click on Share.
 
-### 5. Add Power BI report to Teams channel
+### 5. Add Power BI report to a team channel
 
 Please ensure you have published the Power BI report as explained in last step before going ahead with the next steps.
 
