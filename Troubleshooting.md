@@ -25,4 +25,4 @@ Please use the following guide to troubleshoot if there is any error in the app:
 
 **Didn't find your problem here?**
 
-Please, report the issue [here](https://github.com/OfficeDev/microsoft-teams-<<ToDo>>/issues/new)
+Please, report the issue [here](https://github.com/OfficeDev/microsoft-teams-apps-associateinsights/issues/new)
