@@ -44,7 +44,7 @@ _Note_: Before getting started on creating SharePoint list, please take a note o
 
 Let's get started on creating the SharePoint lists: 
 
-### 1. AppConfigurations
+### 1. AppConfigurations SharePoint list
 
 SharePoint list to store configurable values used in app screens like title, label, logo, etc. Please use the List name as provided and add the columns from below table. 
 
@@ -64,7 +64,7 @@ SharePoint list to store configurable values used in app screens like title, lab
 |	   Sr. No.|Title|LabelValue|ImageURL|
 |---|---|---|---|
 |	   1.|AppTitle|Title of the App (e.g. Fabrikam Electronics) |Not applicable|
-|	   2.|AppTitle_BGColor|Background color of the header in hex code(e.g. #FFFFFF)|Not applicable|
+|	   2.|AppTitle_BGColor|Background color of the header in hex code (e.g. #FFFFFF)|Not applicable|
 |	   3.|App_Logo|Not applicable|URL of the logo of the app (e.g. https://fabrikam.sharepoint.com/fabrikam.png)|
 |	   4.|App_BGImage|Not applicable|URL of the background image of the app (optional)|
 |	   5.|Store_Title|Title text for the Store label (e.g. *Store)|Not applicable|
@@ -146,6 +146,9 @@ Stores values to be used in topic drop-down field.
 |   Name of column|Type|Comment|
 |---|---|---|
 |   Title|Single line of Text|Topic name (e.g. Product availability)|
+
+*  List values:
+   * Once the column is created, please select + New to add entries in SharePoint list. 
  
 ## Step 3: Set up Power Apps package
 
@@ -161,7 +164,7 @@ Stores values to be used in topic drop-down field.
 	
    * Upload the zip package (that you downloaded) via clicking on Upload button.
 
-   * Click on the wrench icon present under ‘Action’ label to changes the name of the app. Change the name of the app and click on save:
+   * Click on the wrench icon present under ‘Action’ label. Rename the app (like {company name} Insights and Save
 		
    [[/Images/importpowerapps-part4.png|Import Power App]]
 	
@@ -191,7 +194,7 @@ Stores values to be used in topic drop-down field.
 
   * Go to Tree View > App > Click on ... > Run OnStart
 
-  * Save the app by going to File -> Save option:
+  * Save the app by going to File > Save 
 
   * Publish the app and close the app.
 
@@ -233,7 +236,7 @@ Here you will have two options i.e. you can make a user as end user of the App o
 
 * Click on "Advanced Permissions settings".
 
-* Click on the Grant Members option from top menu bar and search the user name or type the email address of the user to whom you want to share the site.
+* Click on the Grant Permission option from top menu bar and search the user name or type the email address of the user to whom you want to share the site.
 			
 [[/Images/sharesharepointsite-part2.png|Share SharePoint Site]]
 
@@ -247,16 +250,17 @@ Please follow the steps outlined below to export the app package and add it as a
 ### 1. Export Teams Package 
 * Go to Power Apps [website](https://make.preview.powerapps.com/).
 * Go to Apps menu in the left menu bar and you will be able to see the app you have imported. 
-* Select the imported app, click on Add to Teams and then click on "Download App" to download the app or [Click here](/Package/Associate_Insights_App-Teams_Package.zip) and then click on Download to download zip folder directly
+* Select the imported app, click on Add to Teams and then click on "Download App" to download the app
+
 [[/Images/exportteamspackage.png|Export Teams package]]
 
 ### 2. Add the Power App as a tab in a team channel
 
-*Go to Teams -> Apps (in the left menu) -> Upload a Custom App. Select the downloaded zip package from the previous step and click on "Open".
+* Go to Teams -> Apps (in the left menu) -> Upload a Custom App. Select the downloaded zip package from the previous step and click on "Open".
 	
 [[/Images/addtoteams-part1.png|Add to Teams]]
 	
-*Select 'Add to a team'. On click, Teams will prompt you to select the channel in which you want to add this app. Select the appropriate channel and then click on Add.
+* Select 'Add to a team'. On click, Teams will prompt you to select the channel in which you want to add this app. Select the appropriate channel and then click on Add.
 
 [[/Images/addtoteams-part2.png|Add to Teams]]
 
