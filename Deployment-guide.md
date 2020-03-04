@@ -286,7 +286,7 @@ If you wish to set up a Power BI report that can help to analyse and derive insi
 
 ### 2. Configuring Power BI
 
-* Download the Power BI package which contains the sample report to your local folder. [Click here](/Package/Associate_Insights_Power_BI.pbix) and then click on "Download" button.
+* Download the Power BI package which contains the sample report to your local folder. [Click here](https://github.com/OfficeDev/microsoft-teams-apps-associateinsights/blob/master/Deployment/Associate_Insights_Power_BI.pbix) and then click on "Download" button.
 
 * Open the Power BI file in Power BI desktop and click on “Edit Queries” from the “Home” menu at the top and click on the “Data Source Settings”.
 
