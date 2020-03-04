@@ -71,7 +71,7 @@ SharePoint list to store configurable values used in app screens like title, lab
 |	   6.|Sentiment_Title|Title text for the Sentiment label (e.g. *Sentiment)|Not applicable|
 |	   7.|CustomerType_Title|Title text for the Customer Type label (e.g. *Customer category)|Not applicable|
 |	   8.|Product_Title|Title text for the Product label (e.g. *Products)|Not applicable|
-|	   9.|TopicList_Title|Title text for the Topic label (e.g. *Topics)|Not applicable|
+|	   9.|Topic_Title|Title text for the Topic label (e.g. *Topics)|Not applicable|
 |	   10.|Comment_Title|Title text for the Tell us more comment box label(e.g. *Tell us more)|Not applicable|
 
 **_Best Practices_**:
