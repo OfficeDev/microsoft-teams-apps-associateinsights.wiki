@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Please use the following guide to troubleshoot if there is any error in the app:
 
 **Generic possible issue**: The formula errors identified in the Power Apps even after the configuration and import.
