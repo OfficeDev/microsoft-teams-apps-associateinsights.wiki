@@ -1,5 +1,3 @@
-# Data Stores
-
 The app uses the following data stores:
 
 **SharePoint Lists:**
@@ -35,8 +33,8 @@ Associate Insights app leverages SharePoint list to store product feedback and a
 
 	**Note:** The serial number given above in the table is only for pointing label name in the image below:
 
-	![powerapplistvaluespointingout.png](/Wiki/Images/powerapplistvaluespointingout.png)
-
+[[/Images/powerapplistvaluespointingout.png|Power App List values pointing out]]
+	
 **B. Product feedback list**
 
 *	List Name: Product Feedback
